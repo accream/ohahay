@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-page">
+  <div class="auth-shell">
+    <aside class="auth-brand">
+      <div class="mark">R</div>
+      <h2>Role-Based Access Control</h2>
+      <p>Sign in once and land on the dashboard that matches your role.</p>
+      <ul class="role-list">
+        <li>Admin</li>
+        <li>Manager</li>
+        <li>Staff</li>
+      </ul>
+    </aside>
+
+    <main class="login-card">
+      <h1>Welcome back</h1>
+      <p class="sub">Sign in to your account to continue.</p>
+      <p id="message" class="alert" role="status"></p>
+      <form id="login-form" action="/login" method="post">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" placeholder="Enter your username" required autofocus>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="pw">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button id="toggle-pw" type="button" aria-label="Show or hide password">Show</button>
+          </div>
+        </div>
+        <button class="btn block" type="submit">Sign in</button>
+      </form>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+</body>
+</html>
